@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# TODO: استبدل الرابط التالي برابط GitHub Pages الفعلي الخاص بك
+Sitemap: https://savetubenow.github.io/sitemap.xml

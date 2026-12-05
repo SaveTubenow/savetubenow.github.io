@@ -1,0 +1,19 @@
+{
+  "name": "SaveTube — مدير الوسائط وحالات واتساب",
+  "short_name": "SaveTube",
+  "description": "تطبيق أندرويد لإدارة وتحميل الوسائط، تحويل الفيديو إلى MP3، حفظ حالات واتساب، وخزنة خاصة محمية.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#0b1120",
+  "theme_color": "#2563eb",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
