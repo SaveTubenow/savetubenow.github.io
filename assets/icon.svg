@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="SaveTube App Icon">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0ea5e9"/>
+      <stop offset="55%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#4f46e5"/>
+    </linearGradient>
+    <linearGradient id="arrow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#dbeafe"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <circle cx="256" cy="256" r="168" fill="none" stroke="rgba(255,255,255,0.18)" stroke-width="18"/>
+  <path d="M256 128c13.3 0 24 10.7 24 24v124.1l43-43c9.4-9.4 24.6-9.4 33.9 0s9.4 24.6 0 33.9l-84 84c-9.4 9.4-24.6 9.4-33.9 0l-84-84c-9.4-9.4-9.4-24.6 0-33.9s24.6-9.4 33.9 0l43 43V152c0-13.3 10.7-24 24-24z" fill="url(#arrow)"/>
+  <rect x="148" y="366" width="216" height="28" rx="14" fill="#ffffff" opacity="0.95"/>
+</svg>
